@@ -1,0 +1,5 @@
+/* Task 1: Set smooth scrolling behavior */
+
+html {
+  scroll-behavior: smooth;
+}
