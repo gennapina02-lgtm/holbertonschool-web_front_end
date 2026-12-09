@@ -416,17 +416,15 @@ h6 {
 }
 
 /* Footer address */
-
 .footer-address {
   color: var(--text-color);
 }
 
 /* Social links */
-
 .social-link {
   display: block;
 }
 
-.social-link svg {
+.social-link > svg {
   fill: var(--text-color);
 }
